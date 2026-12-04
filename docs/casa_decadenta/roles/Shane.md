@@ -1,0 +1,16 @@
+# 14. Shane
+
+**Beroep:** Producent
+
+**Attributen:** potlood en agenda, de boekhouding van Clair waarin ze geld verduisterde, een gigantische hoeveelheid drugs
+
+**Tic:** (ongegronde) geruchten over de Castagnetti’s verspreiden
+
+Bekenden:
+
+- *Jean-Pierre:* Je regisseur, hij regisseert je pornofilms. Vorige week hadden jullie nog een goed lopen bedrijfje met Mike de cameraman en de grote pornoster Innie Minnie. Echter zijn deze pas overhoop geschoten door de heersende bende in het dorp waar jullie vandaan kwamen, de Castagnetti’s. Je moest de Castagnetti’s protectiegeld betalen en dat deed je ook netjes, omdat je anders omgelegd zou worden. En ook kon je dan problemen doorspelen naar de mannetjes van de bende, maar dat is nooit nodig geweest. Dat je cameraman en pornoster koud zijn gemaakt, kwam –hoorde je van een Castagnetti- doordat deze twee samen een dealer in elkaar hadden geslagen en zijn drugs gestolen hadden, waarschijnlijk omdat ze zelf al hun geld al verbruikt hadden. Voordat ze koud gemaakt werden, kwam Mike bij jou langs met een grote koffer, die hij graag een tijdje bij jou wilde bewaren. Na zijn dood, heb je zijn koffer opengemaakt en een gigantische hoeveelheid drugs gevonden. Je besloot met Jean-Pierre te vertrekken, op zoek naar een nieuwe cameraman en pornoster. Volgens je regisseur woont de legendarische pornoster Ida in deze stad en verblijft ze vaak hier in het hotel. Haar zou je graag voor je willen laten werken, dat zal flink geld in het laatje brengen.
+- *Clair:* Vroeger heb je bij de bank gewerkt als boekhouder. Op een dag vond je een foutje in de boekhouding van Clair. Ze bleek geld verduisterd te hebben, maar dit niet goed boekhoudkundig opgeschreven te hebben. Ze had hierdoor betrapt kunnen worden en dat heb je voorkomen door opnieuw de boekhouding te doen: alle balansen heb je opnieuw opgemaakt, zodat het er boekhoudkundig weer netjes uitzag en ze er mee weg kon komen. Je deed haar matsen, omdat je al je hele leven stiekem op haar verliefd bent. Na een tijdje boekhouder geweest te zijn in de bank ben je producent geworden, omdat daar meer geld mee te verdienen zou zijn. Dat vind je ergens wel jammer, want je hebt Clair al een hele tijd niet meer gezien.
+- *Wiebe:* Hij is een dichter. Je kent hem van vroeger, toen je zelf nog samen met hem in Tirol op de kunstacademie zaten. Hij gebruikte toen al softdrugs voor de inspiratie. Jij vond dat niet zo nodig, maar je vond het best dat hij zelf wel gebruikte. Later kwam je wel vaker in aanraking met drugs. Je hebt soms wel eens een pornoster gefilmd, die bij haar vertrek haar drugs vergeet. Je verkoopt deze dan door aan Wiebe, zodat je er ook nog wat aan verdient. Maar nu je de gigantische dopelading van Mike hebt, zou je die graag aan hem willen verkopen.
+- *Wolfgang:* toen je met je koffer met drugs door het hotel liep, vroeg deze skileraar jou –nieuwsgierig als hij wel niet is- wat er in zat. Je probeerde zo koel mogelijk als je maar kon te zeggen dat er gewoon kleren in zaten, maar je werd rood. Hij liep na deze reactie snel door, alsof hij het gezien heeft. Je houdt niet van die nieuwsgierigaards als hij. Je hoopt dat hij je nergens van verdenkt.
+
+**Doel:** Pornoster en cameraman vinden, Clair versieren, Mike’s dope verkopen aan Wiebe, uitvinden wat Wolfgang denkt

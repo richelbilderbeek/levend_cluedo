@@ -1,0 +1,13 @@
+# 9. Anna Nas-Boom
+
+Scheikunde lerares, vrouw van Pascal Nas, naïef en gevoelig persoon
+
+***Kledingtips:*** t-shirt met ‘Pascal ♥ Anna’
+
+Al van jongs af aan wist je precies wat je later wilde: de wereld verbeteren! Daarom ben je lerares geworden, want kinderen zijn nog een beetje kneedbaar, terwijl met volwassen toch niets meer te beginnen is. Als die bedorven zijn, dan komt het nooit meer goed. Je hebt bewust voor een VMBO school gekozen, omdat de kinderen op dit schooltype vaak een iets minder goed ontwikkeld gevoel voor normen en waarden en hier kan je dus nog veel bereiken. Je bent een groot fan van Arnold Schwarzenegger, hij wil immers als politicus ook de wereld verbeteren. Verder adoreer je Jan Peter Balkenende, omdat hij Nederland een beetje normen en waarden wil bijbrengen. Omdat jij dit ook wilt voel een grote verbondenheid met JP en je stuurt hem dan ook elke dag een brief, waarin je hem ophemelt en al jouw goede daden uiteenzet. Naast Scheikunde geef je ook nog Levensbeschouwing.
+
+***Pascal Nas, de gymleraar en je man:*** Pascal is een enorm lekker ding en je bent stapelverliefd op hem. Om de wereld te tonen hoe gelukkig je met hem bent draag je een t-shirt met jullie huwelijksfoto erop. Dit doe je ook om andere vrouwen bij hem vandaan te houden, want je bent enorm jaloers aangelegd en Pascal krijgt enorm veel aandacht van andere vrouwen. Het is natuurlijk best moeilijk voor hem om al de aandacht te weerstaan, de arme schat. En die domme trutten die achter hem aanzitten hebben ook geen enkel besef van normen en waarden. Van een getrouwde vent blijf toch je af!! Een half jaar geleden had Nousha hem verleid en de arme schat kon de verleiding niet weerstaan. Toen je dit ontdekte was je enorm van de kaart. Pascal heeft echter toch voor jouw gekozen en heeft beloofd nooit meer vreemd te gaan. Nu is jullie relatie weer helemaal goed. Gelukkig is Nousha dood, zo zie maar weer: God straft onmiddellijk!
+
+***Clarence de Suc, de schooldirecteur:*** Je wilt graag carrière maken op het Philip Freriks college, daarom doe je altijd heel aardig tegen Clarence. Clarence is op zijn beurt ook aardig tegen jouw. Zo was hij een goede steun in de tijd dat Pascal met Nousha vreemd ging.
+
+***Tinus & Rinus, je lievelingsleerlingen:*** Ze zijn altijd heel geïnteresseerd in Scheikunde en halen altijd goede cijfers. Ze vroegen je ooit hoe je een atoombom kunt maken. Je hebt ze uitgelegd dat je hiervoor Radioactief Plutonium nodig bent, maar je hebt ze vervolgens koper-oxide laten zien en zij geloofden dat dit plutonium was. Nadat je dit verteld had is er drie keer ingebroken in je lokaal. De eerste twee keer is er koper-oxide gestolen. De derde keer is er radio-actief plutonium gejat.

@@ -1,0 +1,7 @@
+# 10. Sjaak Bonenstaak
+
+Rijke stinkerd
+
+- *Lobbes:* Heel lang geleden, had jij een boon. Die boon heb jij geplant en er kwam een bonenstaak uit. Jij klom erin en zag in de wolken een kasteel. Hier woonde een reus. En die reus had een hoop geld. Jij hebt veel geld gestolen van die reus, maar de laatste keer had hij je door en rende je achterna. Je klom snel met de bonenstaak naar beneden, hakte de staak snel door en de reus viel op de grond en was dood. Lobbes, de zoon van deze reus, was gedurende de hele periode dat je al het geld stal, op vakantie bij de GVR, maar kwam net terug toen zijn vader achter jou aanzat. Hij zag jou zijn vader vermoorden en dat vind hij niet tof. Maar ach, dat kleine pygmeereusje kan jou toch niks maken.
+- *Roodkapje:* Jij hebt geld en wil macht. En Roodkapje heeft de Rode Kap van Karate op haar hoofd en kan dus goed een robbertje vechten als dat nodig is. Je probeert met haar aan te pappen, want iemand als haar kan wel van pas komen, want je zou graag een misdaadsyndicaat oprichten. Als je met haar hebt en nog een kweker vind, kun je mooi drugs gaan dealen en de macht van de prins overschaduwen. Je probeert haar hart te winnen met mooie en dure cadeaus.
+- *Grover:* De prins vind je maar een sukkel. Hij ziet eruit als een armoedzaaier, die geen cent te makken heeft. Maar Roodkapje heeft wel een relatie met hem. Dat vind je stom van haar, dat ze met hem heeft en je probeert hem goed zwart te maken.

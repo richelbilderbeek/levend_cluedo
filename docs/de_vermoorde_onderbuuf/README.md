@@ -14,3 +14,39 @@ De Vermoorde Onderbuuf is a Levend Cluedo about the stereotypic student life abo
 
 - [Download the script (.doc)](script.doc)
 - [Download the script (.odt)](script.odt)
+- [Download all roles, one role per page (.docx)](roles.docx)
+- [Download all roles, one file per role (.zip)](roles.zip)
+
+## Rollen
+
+| Naam | Functie | Download |
+|------|---------|----------|
+| [Annemarie-Claire](roles/Annemarie_Claire.md) | Bankdirectrice | [.docx](roles/Annemarie_Claire.docx) |
+| [Catharina](roles/Catharina.md) | Student, lid van DUBBELFRIS | [.docx](roles/Catharina.docx) |
+| [Trix](roles/Trix.md) | Korpschef | [.docx](roles/Trix.docx) |
+| [Theo](roles/Theo.md) | Student, lid van DUBBELFRIS | [.docx](roles/Theo.docx) |
+| [Wim](roles/Wim.md) | Vrachtwagenchauffeur | [.docx](roles/Wim.docx) |
+| [Britney](roles/Britney.md) | Student, lid van DUBBELFRIS | [.docx](roles/Britney.docx) |
+| [Nico](roles/Nico.md) | Agent | [.docx](roles/Nico.docx) |
+| [Priscilla](roles/Priscilla.md) | Student, lid van RANJA | [.docx](roles/Priscilla.docx) |
+| [Jan Hertog](roles/Jan_Hertog.md) | Directeur van een supermarkt | [.docx](roles/Jan_Hertog.docx) |
+| [Bep](roles/Bep.md) | Student, lid van RANJA | [.docx](roles/Bep.docx) |
+| [Truus](roles/Truus.md) | Agente | [.docx](roles/Truus.docx) |
+| [Sjakie](roles/Sjakie.md) | Student, lid van RANJA | [.docx](roles/Sjakie.docx) |
+| [Greet](roles/Greet.md) | De vermoorde (spoilers!) | [.docx](roles/Greet.docx) |
+| [Jan-Peter](roles/Jan_Peter.md) | Student, lid van DUBBELFRIS | [.docx](roles/Jan_Peter.docx) |
+| [Jan](roles/Jan.md) | Student, lid van RANJA | [.docx](roles/Jan.docx) |
+
+## Voor de leiding
+
+### Data van gebeurtenissen
+
+\[moord\]: vannacht
+
+\[feest bij zowel Sjakie als Jan-Peter\]: op \[moord\], dus vannacht
+
+\[inbraak kantoor Annemarie\]: eergisteren
+
+\[datum ramkraak\]: vier dagen geleden
+
+\[beroving vrachtauto\]: drie dagen geleden

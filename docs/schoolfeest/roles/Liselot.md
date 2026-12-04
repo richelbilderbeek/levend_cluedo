@@ -1,0 +1,19 @@
+# 3. Liselot
+
+Verlegen Nederlandse leerlinge, met rood haar, sproeten, bril en beugel. Is het pispaaltje van de klas
+
+***Kledingtips:*** truttige a-modieuze kleding, bij voorkeur vloekende kleuren
+
+***Attributen:*** schroevendraaier, secondenlijm
+
+Je bent het pispaaltje van de klas, maar daar ben je inmiddels wel aan gewend, omdat je je hele leven al gepest wordt. Je hebt geen vrienden, maar die mis je ook niet, want je hebt een paard en dat is je beste vriend. Toch ben je niet echt gelukkig, want je wilt wel eens een vriendje en je hebt nog nooit met een jongen gezoend.
+
+> School is voor jouw een hel omdat iedereen je negeert of pest. Om je af te reageren saboteer je de school. Je steelt deurklinken uit de wc, vernielt de intercom en besmeurt spiegels met zeep. Je hebt zelfs een keer de automatische deuren van de ingang versteld, waardoor ze dicht gingen als je er naar toe liep en open als je er vanaf liep. Dat was nog eens lachen!! Omdat iedereen denkt dat je heel braaf bent verdenkt niemand je. Er is door het saboteren een gespannen sfeer ontstaan op school, de leraren vertrouwen bepaalde leerlingen niet meer en iedereen praat over de geheimzinnige saboteur. Het saboteren geeft je een kick, het is een kat en muis spel waar je intens van geniet.
+
+***Lammie:*** een meisje van het kamp dat bij het groepje boeren (Fokko en Ruud) hoort. Je wilt graag haar vriendin worden, omdat ze heel stoer en jongensachtig is. Zij durft wel voor zichzelf op te komen. Lammie heeft je echter een keer betrapt toen je alle kranen van de wc had opengezet zodat de boel zou overstromen. Je hebt je eruit proberen te redden door te zeggen dat de wasbakken smerig waren en je ze even wilde laten schoonspoelen, maar Lammie trapte hier niet in. Sindsdien chanteert ze je: je moet haar huiswerk maken en haar naam op jouw proefwerken zetten (zij zet dan jouw naam op haar proefwerk en omdat ze nogal dom is haal je nu allemaal slechte cijfers). Je zou graag naar de schoolleiding stappen om haar aan te geven, maar dan verraad ze jou.
+
+***Clarence de Suc:*** de schooldirecteur en tevens je privé-orthodontist. Je bent al sinds je 8<sup>e</sup> bij hem in behandeling en draagt ook al sinds die tijd een beugel. Als die er straks af mag dan heb je wel super mooie tanden! Clarence is de enige persoon op school die je in vertrouwen durft te nemen, omdat hij je problemen begrijpt en heel aardig is. Clarence zegt dat de klasgenoten je uit jaloezie pesten, omdat je hogere cijfers haalt dan zij. Hij vindt het belangrijk dat je jezelf blijft, want als je je probeert aan te passen aan de rest dan toon je alleen je zwakte. Volgens hem ben je nu mooi (ook al heb je een bril en beugel en draag je a-modieuze kleding) en moet je jouw uiterlijk niet veranderen.
+
+***Adnan:*** klein opgefokt Marokkaantje. Adnan komt soms met je praten en het lijkt wel of hij je aardig vind. Jij bent echter bang voor hem, omdat hij heel snel opgefokt raakt en mensen met de dood bedreigt als hij boos is. Daarom doe je altijd heel lief tegen hem en luister je aandachtig naar zijn verhalen, zodat hij geen reden heeft om kwaad op jou te worden.
+
+***Boudewijn:*** Een jongen die, in tegenstelling tot je meeste andere klasgenoten, uit een welgesteld milieu komt. Je bent verliefd op hem, omdat hij wat meer relaxed is dan de meeste andere jongens uit je klas. Hij blowt wel eens en dit vind je heel stoer (je wilt zelf ook wel eens blowen, maar je hebt geen vrienden die wiet voor je kunnen regelen) en ook zijn baggy, alternatieve kleding vind je cool. Je hebt aan Clarence verteld dat je stapelgek op hem bent en Clarence heeft je geadviseerd om er werk van te maken, door bij Tinus en Rinus (waar Boudewijn in de klas het meest mee optrekt) te informeren wat hij van jouw vindt. Ze hebben jouw tot op heden niet verteld wat Bouwewijn van je vind, maar inmiddels weet wel de hele klas dat je op Boudewijn bent en wordt je hier mee gepest.

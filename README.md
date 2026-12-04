@@ -11,7 +11,7 @@ This repository contains multiple Levend Cluedo scripts.
 
 - `docs/`: the website content, one folder per script
   - `docs/[script]/README.md`: the page of a script
-  - `docs/[script]/roles/`: one page per role (where available)
+  - `docs/[script]/roles/`: one page per role
 - `scripts/create_role_downloads.py`: creates the downloadable role files
 - `Unprocessed/`: older versions of 'De Ontdekking Van De Hemel'
 
