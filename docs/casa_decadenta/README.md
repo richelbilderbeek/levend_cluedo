@@ -24,37 +24,37 @@ Rollen geschreven door Francesc Montsserrat, Maarten Bleeker en Richèl Bilderbe
 
 ## Rollen
 
-| M/V | Naam | Functie |
-|-----|------|---------|
-| V | [Cathrin](roles/Cathrin.md) | Private eye |
-| M | [Wiebe](roles/Wiebe.md) | dichter, romanticus |
-| M | [Wolfgang](roles/Wolfgang.md) | Skileraar |
-| V | [Daisy](roles/Daisy.md) | Schoonmaakster van het hotel |
-| V | [Lolita](roles/Lolita.md) | Dochter van de directeur van het hotel |
-| V | [Helen](roles/Helen.md) | Vrouw van de directeur van het hotel |
-| M | [Brad](roles/Brad.md) | Directeur van het hotel |
-| V | [Mamma](roles/Mamma.md) | beginnende prostituees de kneepjes van het vak leren, voormalig verpleegster |
-| V | [Clair](roles/Clair.md) | Bankdirectrice |
-| V | [Pearl](roles/Pearl.md) | Hoer |
-| M | [El Banjo](roles/El_Banjo.md) | Pooier |
-| V | [Diamond](roles/Diamond.md) | Hoer voor El Banjo |
-| M | [Jimmy](roles/Jimmy.md) | Cameraman |
-| M | [Shane](roles/Shane.md) | Producent |
-| M | [Jean-Pierre](roles/Jean_Pierre.md) | Regisseur van pornofilms |
-| M | [Johannes de Doper](roles/Johannes_de_Doper.md) | Dealer |
-| M | [David](roles/David.md) | Mannetje onder Calzone ai Funghi, Jood |
-| M | [Calzone ai Funghi](roles/Calzone_ai_Funghi.md) | Donne (=leider van de Trampolini’s), Italiaan |
-| M | [Castro](roles/Castro.md) | Executor (=huurmoordenaar), Ier |
-| M | [Friedrich](roles/Friedrich.md) | Burgemeester van de stad Tirol |
-| V | [Soft](roles/Soft.md) | Hoer |
-| M | [Marvin](roles/Marvin.md) | Pooier |
-| V | [Bubblin’](roles/Bubblin.md) | Hoer |
-| V | [Ida](roles/Ida.md) | Vrouw van de burgemeester, pornoster (Amber) |
-| V | [Britney](roles/Britney.md) | Naaktfotomodel |
-| M | [Steven](roles/Steven.md) | Impresario |
-| V | [Marie](roles/Marie.md) | Vakantievierende Nobelprijswinnares Biologie |
-| V | [Jomanda](roles/Jomanda.md) | Nep healer en medium, actrice |
-| V | [Hedwig](roles/Hedwig.md) | Iemand met het syndroom van Down |
+| Geslacht | Naam | Functie |
+|:--------:|------|---------|
+| ♀️ | [Cathrin](roles/Cathrin.md) | Private eye |
+| ♂️ | [Wiebe](roles/Wiebe.md) | dichter, romanticus |
+| ♂️ | [Wolfgang](roles/Wolfgang.md) | Skileraar |
+| ♀️ | [Daisy](roles/Daisy.md) | Schoonmaakster van het hotel |
+| ♀️ | [Lolita](roles/Lolita.md) | Dochter van de directeur van het hotel |
+| ♀️ | [Helen](roles/Helen.md) | Vrouw van de directeur van het hotel |
+| ♂️ | [Brad](roles/Brad.md) | Directeur van het hotel |
+| ♀️ | [Mamma](roles/Mamma.md) | beginnende prostituees de kneepjes van het vak leren, voormalig verpleegster |
+| ♀️ | [Clair](roles/Clair.md) | Bankdirectrice |
+| ♀️ | [Pearl](roles/Pearl.md) | Hoer |
+| ♂️ | [El Banjo](roles/El_Banjo.md) | Pooier |
+| ♀️ | [Diamond](roles/Diamond.md) | Hoer voor El Banjo |
+| ♂️ | [Jimmy](roles/Jimmy.md) | Cameraman |
+| ♂️ | [Shane](roles/Shane.md) | Producent |
+| ♂️ | [Jean-Pierre](roles/Jean_Pierre.md) | Regisseur van pornofilms |
+| ♂️ | [Johannes de Doper](roles/Johannes_de_Doper.md) | Dealer |
+| ♂️ | [David](roles/David.md) | Mannetje onder Calzone ai Funghi, Jood |
+| ♂️ | [Calzone ai Funghi](roles/Calzone_ai_Funghi.md) | Donne (=leider van de Trampolini’s), Italiaan |
+| ♂️ | [Castro](roles/Castro.md) | Executor (=huurmoordenaar), Ier |
+| ♂️ | [Friedrich](roles/Friedrich.md) | Burgemeester van de stad Tirol |
+| ♀️ | [Soft](roles/Soft.md) | Hoer |
+| ♂️ | [Marvin](roles/Marvin.md) | Pooier |
+| ♀️ | [Bubblin’](roles/Bubblin.md) | Hoer |
+| ♀️ | [Ida](roles/Ida.md) | Vrouw van de burgemeester, pornoster (Amber) |
+| ♀️ | [Britney](roles/Britney.md) | Naaktfotomodel |
+| ♂️ | [Steven](roles/Steven.md) | Impresario |
+| ♀️ | [Marie](roles/Marie.md) | Vakantievierende Nobelprijswinnares Biologie |
+| ♀️ | [Jomanda](roles/Jomanda.md) | Nep healer en medium, actrice |
+| ♀️ | [Hedwig](roles/Hedwig.md) | Iemand met het syndroom van Down |
 
 ??? note "Voor de leiding"
 

@@ -27,24 +27,24 @@ Vandaag is er op vliegveld Eelde een vliegtuig neergestort met alle leden van de
 
 ## Rollen
 
-| M/V | Naam | Functie |
-|-----|------|---------|
-| M | [Thomas](roles/Thomas.md) | Lid van dispuut ‘Hero’ |
-| V | [Truus](roles/Truus.md) | Lid van dispuut ‘Hero’ |
-| M | [Janjaap](roles/Janjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
-| V | [Kittie](roles/Kittie.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
-| M | [Ronald](roles/Ronald.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
-| M | [Jaapjanjaap](roles/Jaapjanjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
-| M | [Rudi](roles/Rudi.md) | Lid van dispuut ‘Hero’, praat met een ‘erw’ |
-| V | [Katjaapjan](roles/Katjaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
-| M | [Marcel](roles/Marcel.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
-| V | [Birgit](roles/Birgit.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
-| V | [Maria](roles/Maria.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
-| M | [Jaapjan](roles/Jaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
-| V | [Bridget](roles/Bridget.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
-| M | [Henk](roles/Henk.md) | Lid van dispuut Hero, praat met een ‘erw’ |
-| V | [Sonya](roles/Sonya.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
-| V | [Tanya](roles/Tanya.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| Geslacht | Naam | Functie |
+|:--------:|------|---------|
+| ♂️ | [Thomas](roles/Thomas.md) | Lid van dispuut ‘Hero’ |
+| ♀️ | [Truus](roles/Truus.md) | Lid van dispuut ‘Hero’ |
+| ♂️ | [Janjaap](roles/Janjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| ♀️ | [Kittie](roles/Kittie.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| ♂️ | [Ronald](roles/Ronald.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| ♂️ | [Jaapjanjaap](roles/Jaapjanjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| ♂️ | [Rudi](roles/Rudi.md) | Lid van dispuut ‘Hero’, praat met een ‘erw’ |
+| ♀️ | [Katjaapjan](roles/Katjaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| ♂️ | [Marcel](roles/Marcel.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| ♀️ | [Birgit](roles/Birgit.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| ♀️ | [Maria](roles/Maria.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| ♂️ | [Jaapjan](roles/Jaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| ♀️ | [Bridget](roles/Bridget.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| ♂️ | [Henk](roles/Henk.md) | Lid van dispuut Hero, praat met een ‘erw’ |
+| ♀️ | [Sonya](roles/Sonya.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| ♀️ | [Tanya](roles/Tanya.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
 
 ??? note "Voor de leiding"
 

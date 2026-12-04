@@ -51,23 +51,23 @@ De resterende 15/16de van de bevolking zijn:
 
 ## Rollen
 
-| M/V | Naam | Functie |
-|-----|------|---------|
-| M | [Arnout](roles/Arnout.md) | Veldwachter |
-| M | [Boris](roles/Boris.md) | Burgemeester |
-| M | [Eduard](roles/Eduard.md) | Geestelijke |
-| V | [Eppel](roles/Eppel.md) | Uitvindster |
-| V | [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje |
-| V | [Godelief](roles/Godelief.md) | Barvrouw |
-| M | [Hans](roles/Hans.md) | Postbode/robot |
-| V | [Hee](roles/Hee.md) | Slavin |
-| M | [Hiëronimus](roles/Hieronimus.md) | Astroloog |
-| M | [Isaac](roles/Isaac.md) | Brug/tunnelbouwer |
-| M | [Jezus](roles/Jezus.md) | Timmerman |
-| V | [Moen](roles/Moen.md) | Beeldhoudster |
-| V | [Pamela](roles/Pamela.md) | Non |
-| V | [Wibra](roles/Wibra.md) | Non |
-| M | [Wie](roles/Wie.md) | Boer |
+| Geslacht | Naam | Functie |
+|:--------:|------|---------|
+| ♂️ | [Arnout](roles/Arnout.md) | Veldwachter |
+| ♂️ | [Boris](roles/Boris.md) | Burgemeester |
+| ♂️ | [Eduard](roles/Eduard.md) | Geestelijke |
+| ♀️ | [Eppel](roles/Eppel.md) | Uitvindster |
+| ♀️ | [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje |
+| ♀️ | [Godelief](roles/Godelief.md) | Barvrouw |
+| ♂️ | [Hans](roles/Hans.md) | Postbode/robot |
+| ♀️ | [Hee](roles/Hee.md) | Slavin |
+| ♂️ | [Hiëronimus](roles/Hieronimus.md) | Astroloog |
+| ♂️ | [Isaac](roles/Isaac.md) | Brug/tunnelbouwer |
+| ♂️ | [Jezus](roles/Jezus.md) | Timmerman |
+| ♀️ | [Moen](roles/Moen.md) | Beeldhoudster |
+| ♀️ | [Pamela](roles/Pamela.md) | Non |
+| ♀️ | [Wibra](roles/Wibra.md) | Non |
+| ♂️ | [Wie](roles/Wie.md) | Boer |
 
 ??? note "Voor de leiding"
 
