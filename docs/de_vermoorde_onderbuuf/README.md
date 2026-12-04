@@ -33,20 +33,25 @@ De Vermoorde Onderbuuf is a Levend Cluedo about the stereotypic student life abo
 | [Bep](roles/Bep.md) | Student, lid van RANJA | [.docx](roles/Bep.docx) |
 | [Truus](roles/Truus.md) | Agente | [.docx](roles/Truus.docx) |
 | [Sjakie](roles/Sjakie.md) | Student, lid van RANJA | [.docx](roles/Sjakie.docx) |
-| [Greet](roles/Greet.md) | De vermoorde (spoilers!) | [.docx](roles/Greet.docx) |
 | [Jan-Peter](roles/Jan_Peter.md) | Student, lid van DUBBELFRIS | [.docx](roles/Jan_Peter.docx) |
 | [Jan](roles/Jan.md) | Student, lid van RANJA | [.docx](roles/Jan.docx) |
 
-## Voor de leiding
+??? note "Voor de leiding"
 
-### Data van gebeurtenissen
+    **16. Greet**
 
-\[moord\]: vannacht
+    Tuin wordt ondergekotst door Sjakie en Jan-Peter.
 
-\[feest bij zowel Sjakie als Jan-Peter\]: op \[moord\], dus vannacht
+    Afgelopen nacht gaven ze beiden een feestje. Ze belde de politie en Nico kwam. Hij weigerde om de beide studenten tot orde te manen. Greet chanteerde Nico ermee dat ze wist van zijn studenten-zwartmaak-acties. Omdat Nico dat irritant vond werd ze door Nico vermoord en in haar tuin gelegd.
 
-\[inbraak kantoor Annemarie\]: eergisteren
+    **Data van gebeurtenissen**
 
-\[datum ramkraak\]: vier dagen geleden
+    \[moord\]: vannacht
 
-\[beroving vrachtauto\]: drie dagen geleden
+    \[feest bij zowel Sjakie als Jan-Peter\]: op \[moord\], dus vannacht
+
+    \[inbraak kantoor Annemarie\]: eergisteren
+
+    \[datum ramkraak\]: vier dagen geleden
+
+    \[beroving vrachtauto\]: drie dagen geleden

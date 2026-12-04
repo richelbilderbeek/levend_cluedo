@@ -108,10 +108,13 @@ weduwe
 | [Willy](roles/Willy.md) | Poëet | [.docx](roles/Willy.docx) |
 | [Jannie](roles/Jannie.md) | Bazin 'In De Walrus' | [.docx](roles/Jannie.docx) |
 | [Jaap](roles/Jaap.md) | Baas van 'In De Walrus' | [.docx](roles/Jaap.docx) |
-| [Henk](roles/Henk.md) | De vermoordde | [.docx](roles/Henk.docx) |
 
-## Voor de leiding
+??? note "Voor de leiding"
 
-### De moord verklaard
+    **20. Henk**
 
-Willy, de poëet heeft het gedaan. Dit omdat Henk en Hetty hun bier 'pils' wilden gaan noemen.
+    De vermoordde
+
+    **De moord verklaard**
+
+    Willy, de poëet heeft het gedaan. Dit omdat Henk en Hetty hun bier 'pils' wilden gaan noemen.

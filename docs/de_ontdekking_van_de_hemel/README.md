@@ -74,9 +74,12 @@ De resterende 15/16de van de bevolking zijn:
 | [Wibra](roles/Wibra.md) | Non | [.docx](roles/Wibra.docx) |
 | [Wie](roles/Wie.md) | Boer | [.docx](roles/Wie.docx) |
 
-Wijlen (niet gespeeld):
+??? note "Voor de leiding"
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Heilige Harrie](roles/Harrie.md) | Zwerver | [.docx](roles/Harrie.docx) |
-| [Kenau](roles/Kenau.md) | Smid | [.docx](roles/Kenau.docx) |
+    **16. WEILEN Kenau, smid**
+
+    Vermoord, omdat ze het draaimechaniek van het eiland in gevaar bracht volgens Hiëronimus. Je bent vermoord doordat er een steen voor de ingang van de grot werd geworpen toen jij nog in de grot was. Je bent van de dorst uitgedroogd.
+
+    **17.	WEILEN Heilige Harrie, zwerver**
+
+    Je bent in een raket gelanceerd op Hemelvaartdag , terwijl je gewoon je roes lag uit te slapen. Op 10 meter hoogte blijft het raket hangen. Jij ziet aan de andere kant van de koepel een totaal andere wereld en wil dit kenbaar maken een de dorpelingen door met de armen en benen boodschappen te vormen. Op Hemelvaldag, na drie dagen in de koepel hebben gehangen en veel bewogen te hebben, ben jij echter zodanig afgevallen, doordat je niet kunt eten, dat je door het gat in de koepel van het eiland heen valt, je bent dan al dood. Door de dorpelingen wordt je heilig verklaard.
