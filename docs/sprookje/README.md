@@ -4,7 +4,7 @@ Levend Cluedo 'Sprookje' was written by Martijn Hennink and Richel Bilderbeek at
 
 - Written: 2000-03-22
 - Theme: Fairytales
-- Roles: 20: 11x male, 9x female
+- Roles: 20: 12x male, 8x female
 - Difficulty: Medium
 - Age: 16+
 
@@ -31,7 +31,7 @@ Sprookje is a Levend Cluedo situated in a fairytale forest. The (mostly stupid) 
 | ♂️ | [Papier](roles/Papier.md) | Een beetje een watjesspookje |
 | ♂️ | [Steen](roles/Steen.md) | Een gemeen en militaristisch spookje |
 | ♂️ | [Schaar](roles/Schaar.md) | Een aardig en dealend spookje |
-| ♀️ | [Gans](roles/Gans.md) | De zus van Rietje |
+| ♂️ | [Gans](roles/Gans.md) | De zus van Rietje |
 | ♀️ | [Rietje](roles/Rietje.md) | Junk en de zus van Gans |
 | ♂️ | [Tom](roles/Tom.md) | Meester in de Grimmse vechtkunst, ex-moordenaar, volgeling |
 | ♀️ | [Hester](roles/Hester.md) | Heroinehoer |

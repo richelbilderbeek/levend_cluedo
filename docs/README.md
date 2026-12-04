@@ -29,6 +29,6 @@ Script                                                       | Written    | Them
 [Piraten](piraten/README.md)                                 | 2002-02    | Pirates                   | 17: 9x male, 8x female   | Easy   | All
 [Het Witte Licht](het_witte_licht/README.md)                 | 2001-04    | Small village and soccer  | 12: 7x male, 5x female   | Medium | All
 [Casa Decadenta](casa_decadenta/README.md)                   | 2000-04-15 | Organized crime           | 29: 14x male, 15x female | Medium | 18+
-[Sprookje](sprookje/README.md)                               | 2000-03-22 | Fairytales                | 20: 11x male, 9x female  | Medium | 16+
+[Sprookje](sprookje/README.md)                               | 2000-03-22 | Fairytales                | 20: 12x male, 8x female  | Medium | 16+
 [Juine Anno 2000](juine_anno_2000/README.md)                 | 1999-11    | Small village             | 21: 10x male, 11x female | Easy   | All
 [President](president/README.md)                             | 1999-12-20 | Royal class life          | 20: 8x male, 12x female  | Medium | 18+
