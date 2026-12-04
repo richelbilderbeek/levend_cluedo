@@ -12,31 +12,31 @@ De Vermoorde Onderbuuf is a Levend Cluedo about the stereotypic student life abo
 
 ## Downloads
 
-- [Download the script (.doc)](script.doc)
-- [Download the script (.odt)](script.odt)
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Annemarie-Claire](roles/Annemarie_Claire.md) | Bankdirectrice |
-| [Catharina](roles/Catharina.md) | Student, lid van DUBBELFRIS |
-| [Trix](roles/Trix.md) | Korpschef |
-| [Theo](roles/Theo.md) | Student, lid van DUBBELFRIS |
-| [Wim](roles/Wim.md) | Vrachtwagenchauffeur |
-| [Britney](roles/Britney.md) | Student, lid van DUBBELFRIS |
-| [Nico](roles/Nico.md) | Agent |
-| [Priscilla](roles/Priscilla.md) | Student, lid van RANJA |
-| [Jan Hertog](roles/Jan_Hertog.md) | Directeur van een supermarkt |
-| [Bep](roles/Bep.md) | Student, lid van RANJA |
-| [Truus](roles/Truus.md) | Agente |
-| [Sjakie](roles/Sjakie.md) | Student, lid van RANJA |
-| [Jan-Peter](roles/Jan_Peter.md) | Student, lid van DUBBELFRIS |
-| [Jan](roles/Jan.md) | Student, lid van RANJA |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| V | [Annemarie-Claire](roles/Annemarie_Claire.md) | Bankdirectrice |
+| V | [Catharina](roles/Catharina.md) | Student, lid van DUBBELFRIS |
+| V | [Trix](roles/Trix.md) | Korpschef |
+| M | [Theo](roles/Theo.md) | Student, lid van DUBBELFRIS |
+| M | [Wim](roles/Wim.md) | Vrachtwagenchauffeur |
+| V | [Britney](roles/Britney.md) | Student, lid van DUBBELFRIS |
+| M | [Nico](roles/Nico.md) | Agent |
+| V | [Priscilla](roles/Priscilla.md) | Student, lid van RANJA |
+| M | [Jan Hertog](roles/Jan_Hertog.md) | Directeur van een supermarkt |
+| V | [Bep](roles/Bep.md) | Student, lid van RANJA |
+| V | [Truus](roles/Truus.md) | Agente |
+| M | [Sjakie](roles/Sjakie.md) | Student, lid van RANJA |
+| M | [Jan-Peter](roles/Jan_Peter.md) | Student, lid van DUBBELFRIS |
+| M | [Jan](roles/Jan.md) | Student, lid van RANJA |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.doc)](script.doc)
+    - [Origineel script (.odt)](script.odt)
 
     **16. Greet**
 

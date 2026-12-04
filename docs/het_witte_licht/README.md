@@ -12,7 +12,6 @@ Het Witte Licht is an advanced Levend Cluedo situated in a soccer-mad small vill
 
 ## Downloads
 
-- [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
 
 ## Setting
@@ -61,24 +60,25 @@ Geschreven door Bart Pander en Richèl Bilderbeek
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Snoelkuh](roles/Snoelkuh.md) | Hooligan van FC Noppuhjagers |
-| [Frickckuh](roles/Frickckuh.md) | Hooligan van FC Noppuhjagers |
-| [Bello](roles/Bello.md) | Supporter KLOMP |
-| [Ebbe](roles/Ebbe.md) | Supporter KLOMP |
-| [Sjon](roles/Sjon.md) | Keeper van KLOMP |
-| [Druijfje](roles/Druijfje.md) | Vrouw van Gullip (die eigenlijk een vrouw is!) |
-| [Spuck](roles/Spuck.md) | Scheidsrechter |
-| [Sjaan](roles/Sjaan.md) | Scout van FC KGM |
-| [Oes](roles/Oes.md) | Dokter van de streek Noppuh |
-| [L4-AQ](roles/L4_AQ.md) | Buitenaards wezen, als dekmantel cheerleader van KLOMP |
-| [Øckul](roles/Ockul.md) | Kantinebeheerder van het enige voetbalveld van de streek Noppuh |
-| [Sjaak](roles/Sjaak.md) | Spits van FC Noppuhjagers |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| V | [Snoelkuh](roles/Snoelkuh.md) | Hooligan van FC Noppuhjagers |
+| M | [Frickckuh](roles/Frickckuh.md) | Hooligan van FC Noppuhjagers |
+| M | [Bello](roles/Bello.md) | Supporter KLOMP |
+| M | [Ebbe](roles/Ebbe.md) | Supporter KLOMP |
+| M | [Sjon](roles/Sjon.md) | Keeper van KLOMP |
+| V | [Druijfje](roles/Druijfje.md) | Vrouw van Gullip (die eigenlijk een vrouw is!) |
+| V | [Spuck](roles/Spuck.md) | Scheidsrechter |
+| V | [Sjaan](roles/Sjaan.md) | Scout van FC KGM |
+| M | [Oes](roles/Oes.md) | Dokter van de streek Noppuh |
+| V | [L4-AQ](roles/L4_AQ.md) | Buitenaards wezen, als dekmantel cheerleader van KLOMP |
+| V | [Øckul](roles/Ockul.md) | Kantinebeheerder van het enige voetbalveld van de streek Noppuh |
+| M | [Sjaak](roles/Sjaak.md) | Spits van FC Noppuhjagers |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)
 
     **13. Gullip (overleden)**
 

@@ -12,7 +12,6 @@ President is a Levend Cluedo situated in a bar with a wide range of character ro
 
 ## Downloads
 
-- [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
 
 ## Setting
@@ -27,29 +26,30 @@ Tijdens het tellen van de stemmen op 10 Juni 2004 leek het eerst dat de langhari
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Bonnie](roles/Bonnie.md) | Dievegge |
-| [Maria](roles/Maria.md) | Minister van onderwijs |
-| [Loïs](roles/Lois.md) | Reporter |
-| [James](roles/James.md) | Barman |
-| [Jan-Harm (Sjamaan)](roles/Jan_Harm.md) | Dealer en wapenhandelaar |
-| [Angie (Angel)](roles/Angie.md) | Vriendinnetje van Sjamaan |
-| [Victor](roles/Victor.md) | President |
-| [Leonie](roles/Leonie.md) | Vrouw van de president |
-| [Gordon](roles/Gordon.md) | Detective |
-| [Mike](roles/Mike.md) | Cameraman |
-| [Willem](roles/Willem.md) | Zoon van de president |
-| [Stephanie](roles/Stephanie.md) | Vriendinnetje van Willem |
-| [Viola](roles/Viola.md) | Schobbejak, machtswellusteling |
-| [Alice](roles/Alice.md) | Vrouw van de minister van Economische Dingen Judas |
-| [Judas](roles/Judas.md) | Minister van Economische Dingen |
-| [Christine](roles/Christine.md) | Fotografe en Secretaresse met fototoestel |
-| [Margareth](roles/Margareth.md) | Minister van Defensie |
-| [John](roles/John.md) | Hippie |
-| [Jane](roles/Jane.md) | Sensatiebeluste jonge vrouw |
-| [Cammy](roles/Cammy.md) | Kolonel |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| V | [Bonnie](roles/Bonnie.md) | Dievegge |
+| V | [Maria](roles/Maria.md) | Minister van onderwijs |
+| V | [Loïs](roles/Lois.md) | Reporter |
+| M | [James](roles/James.md) | Barman |
+| M | [Jan-Harm (Sjamaan)](roles/Jan_Harm.md) | Dealer en wapenhandelaar |
+| V | [Angie (Angel)](roles/Angie.md) | Vriendinnetje van Sjamaan |
+| M | [Victor](roles/Victor.md) | President |
+| V | [Leonie](roles/Leonie.md) | Vrouw van de president |
+| M | [Gordon](roles/Gordon.md) | Detective |
+| M | [Mike](roles/Mike.md) | Cameraman |
+| M | [Willem](roles/Willem.md) | Zoon van de president |
+| V | [Stephanie](roles/Stephanie.md) | Vriendinnetje van Willem |
+| V | [Viola](roles/Viola.md) | Schobbejak, machtswellusteling |
+| V | [Alice](roles/Alice.md) | Vrouw van de minister van Economische Dingen Judas |
+| M | [Judas](roles/Judas.md) | Minister van Economische Dingen |
+| V | [Christine](roles/Christine.md) | Fotografe en Secretaresse met fototoestel |
+| V | [Margareth](roles/Margareth.md) | Minister van Defensie |
+| M | [John](roles/John.md) | Hippie |
+| V | [Jane](roles/Jane.md) | Sensatiebeluste jonge vrouw |
+| V | [Cammy](roles/Cammy.md) | Kolonel |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)

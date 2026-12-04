@@ -12,7 +12,6 @@ Juine Anno 1900 is a Levend Cluedo script situated in Juine, a very small villag
 
 ## Downloads
 
-- [Download the script and setting description (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
 
 ## Setting
@@ -85,31 +84,32 @@ weduwe
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Mario](roles/Mario.md) | Eigenaar pizzaria (met bezorgservice) |
-| [Stef](roles/Stef.md) | Smid |
-| [Alexander](roles/Alexander.md) | Houthakker |
-| [Wally](roles/Wally.md) | Visser |
-| [Piet](roles/Piet.md) | Eigenaar Chinees restaurant (met bezorgservice) |
-| [Theo](roles/Theo.md) | Fietsenmaker |
-| [Mozuf](roles/Mozuf.md) | Arkbouwer, weerman |
-| [Truus](roles/Truus.md) | Barvrouw 'Het Centrum' |
-| [Dokter Bernard](roles/Dokter_Bernard.md) | Tandarts |
-| [Rosa](roles/Rosa.md) | Communiste uit Moskou |
-| [Hetty de 119<sup>e</sup>](roles/Hetty_de_119e.md) | Kroegbazin 'Het Centrum' |
-| [Magdaria](roles/Magdaria.md) | Barvrouw 'In De Walrus' |
-| [Mien](roles/Mien.md) | Mijnwerkster |
-| [Cornée](roles/Cornee.md) | De SRV-fiets-eigenaresse |
-| [Madelène](roles/Madelene.md) | Eigenaresse van dierenwinkel 'In Het Poesje' |
-| [Debby](roles/Debby.md) | Dominee uit Reykjavik |
-| [Willy](roles/Willy.md) | Poëet |
-| [Jannie](roles/Jannie.md) | Bazin 'In De Walrus' |
-| [Jaap](roles/Jaap.md) | Baas van 'In De Walrus' |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| M | [Mario](roles/Mario.md) | Eigenaar pizzaria (met bezorgservice) |
+| M | [Stef](roles/Stef.md) | Smid |
+| M | [Alexander](roles/Alexander.md) | Houthakker |
+| M | [Wally](roles/Wally.md) | Visser |
+| M | [Piet](roles/Piet.md) | Eigenaar Chinees restaurant (met bezorgservice) |
+| M | [Theo](roles/Theo.md) | Fietsenmaker |
+| M | [Mozuf](roles/Mozuf.md) | Arkbouwer, weerman |
+| V | [Truus](roles/Truus.md) | Barvrouw 'Het Centrum' |
+| M | [Dokter Bernard](roles/Dokter_Bernard.md) | Tandarts |
+| V | [Rosa](roles/Rosa.md) | Communiste uit Moskou |
+| V | [Hetty de 119<sup>e</sup>](roles/Hetty_de_119e.md) | Kroegbazin 'Het Centrum' |
+| V | [Magdaria](roles/Magdaria.md) | Barvrouw 'In De Walrus' |
+| V | [Mien](roles/Mien.md) | Mijnwerkster |
+| V | [Cornée](roles/Cornee.md) | De SRV-fiets-eigenaresse |
+| V | [Madelène](roles/Madelene.md) | Eigenaresse van dierenwinkel 'In Het Poesje' |
+| V | [Debby](roles/Debby.md) | Dominee uit Reykjavik |
+| M | [Willy](roles/Willy.md) | Poëet |
+| V | [Jannie](roles/Jannie.md) | Bazin 'In De Walrus' |
+| M | [Jaap](roles/Jaap.md) | Baas van 'In De Walrus' |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)
 
     **20. Henk**
 

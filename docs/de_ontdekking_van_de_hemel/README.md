@@ -20,9 +20,6 @@ This Levend Cluedo is suitable for all ages.
 - Setting: to be handed out to all ([.odt](setting.odt), [.doc](setting.doc))
 - [Newspaper](newspaper.md): to be handed out to all
   ([.pdf](newspaper.pdf))
-- Individual scripts: to be distributed to the individual actors
-  - [Original script (.odt)](script.odt)
-  - [Original script (.doc)](script.doc)
 
 ## Setting
 
@@ -54,27 +51,29 @@ De resterende 15/16de van de bevolking zijn:
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Arnout](roles/Arnout.md) | Veldwachter |
-| [Boris](roles/Boris.md) | Burgemeester |
-| [Eduard](roles/Eduard.md) | Geestelijke |
-| [Eppel](roles/Eppel.md) | Uitvindster |
-| [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje |
-| [Godelief](roles/Godelief.md) | Barvrouw |
-| [Hans](roles/Hans.md) | Postbode/robot |
-| [Hee](roles/Hee.md) | Slavin |
-| [Hiëronimus](roles/Hieronimus.md) | Astroloog |
-| [Isaac](roles/Isaac.md) | Brug/tunnelbouwer |
-| [Jezus](roles/Jezus.md) | Timmerman |
-| [Moen](roles/Moen.md) | Beeldhoudster |
-| [Pamela](roles/Pamela.md) | Non |
-| [Wibra](roles/Wibra.md) | Non |
-| [Wie](roles/Wie.md) | Boer |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| M | [Arnout](roles/Arnout.md) | Veldwachter |
+| M | [Boris](roles/Boris.md) | Burgemeester |
+| M | [Eduard](roles/Eduard.md) | Geestelijke |
+| V | [Eppel](roles/Eppel.md) | Uitvindster |
+| V | [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje |
+| V | [Godelief](roles/Godelief.md) | Barvrouw |
+| M | [Hans](roles/Hans.md) | Postbode/robot |
+| V | [Hee](roles/Hee.md) | Slavin |
+| M | [Hiëronimus](roles/Hieronimus.md) | Astroloog |
+| M | [Isaac](roles/Isaac.md) | Brug/tunnelbouwer |
+| M | [Jezus](roles/Jezus.md) | Timmerman |
+| V | [Moen](roles/Moen.md) | Beeldhoudster |
+| V | [Pamela](roles/Pamela.md) | Non |
+| V | [Wibra](roles/Wibra.md) | Non |
+| M | [Wie](roles/Wie.md) | Boer |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)
+    - [Origineel script (.doc)](script.doc)
 
     **16. WEILEN Kenau, smid**
 

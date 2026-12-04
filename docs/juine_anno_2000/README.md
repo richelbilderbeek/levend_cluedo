@@ -12,7 +12,6 @@ Juine Anno 2000 is a Levend Cluedo situated in a small village called Juine. The
 
 ## Downloads
 
-- [Download the script and setting description (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
 
 ## Setting
@@ -61,30 +60,31 @@ Het nieuw geadopteerde kindje van de pastoor heet Hührdjatgnoeipschnoelg
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Henk de CCXVIe (=216e)](roles/Henk_de_CCXVIe.md) | Caféhouder van het café 'Het Centrum' |
-| [Hetty de CCXVIe (=216e)](roles/Hetty_de_CCXVIe.md) | Vrouw Henk de CCXVIe |
-| [Gijsbrecht](roles/Gijsbrecht.md) | Katholiek pastoor van het dorp Juine |
-| [Hans](roles/Hans.md) | Partner van de visboer |
-| [Ruud](roles/Ruud.md) | Postbode van het dorp Juine |
-| [Tom](roles/Tom.md) | Schillenboer |
-| [Jacoba](roles/Jacoba.md) | Vrouw van de schillenboer Tom, spiritueel |
-| [Klaas](roles/Klaas.md) | Schoolmeester van de middelbare school 'De Vlindertuin' |
-| [Clara](roles/Clara.md) | Vrouw van Arend-Jan, de notaris |
-| [Arend-Jan](roles/Arend_Jan.md) | De notaris van Juine |
-| [Christiaan](roles/Christiaan.md) | Apotheker en dokter van het dorp Juine |
-| [Harry](roles/Harry.md) | Visboer te Juine |
-| [Piet](roles/Piet.md) | Dorpsgek (als dekmantel) |
-| [Bep](roles/Bep.md) | Vrouw van apotheker en dokter Christiaan |
-| [Tina](roles/Tina.md) | Oude vrijster |
-| [Hührdjatgnoeipschnoelg](roles/Huhrdjatgnoeipschnoelg.md) | Door pastoor Gijsbrecht geadopteerd kindje |
-| [Henk de CCXVIIe (=217e)](roles/Henk_de_CCXVIIe.md) | Zoon van caféhouder Henk en Hetty van café 'Het Centrum' |
-| [Bella](roles/Bella.md) | Dochter van de kroegbazen van café 'In de Walrus' |
-| [Truus](roles/Truus.md) | Bardame van Anita en Anton van café 'In de Walrus' |
-| [Marloes](roles/Marloes.md) | Veldwachter |
-| [Anita](roles/Anita.md) | Weduwe van wijlen Anton |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| M | [Henk de CCXVIe (=216e)](roles/Henk_de_CCXVIe.md) | Caféhouder van het café 'Het Centrum' |
+| V | [Hetty de CCXVIe (=216e)](roles/Hetty_de_CCXVIe.md) | Vrouw Henk de CCXVIe |
+| M | [Gijsbrecht](roles/Gijsbrecht.md) | Katholiek pastoor van het dorp Juine |
+| V | [Hans](roles/Hans.md) | Partner van de visboer |
+| M | [Ruud](roles/Ruud.md) | Postbode van het dorp Juine |
+| M | [Tom](roles/Tom.md) | Schillenboer |
+| V | [Jacoba](roles/Jacoba.md) | Vrouw van de schillenboer Tom, spiritueel |
+| M | [Klaas](roles/Klaas.md) | Schoolmeester van de middelbare school 'De Vlindertuin' |
+| V | [Clara](roles/Clara.md) | Vrouw van Arend-Jan, de notaris |
+| M | [Arend-Jan](roles/Arend_Jan.md) | De notaris van Juine |
+| M | [Christiaan](roles/Christiaan.md) | Apotheker en dokter van het dorp Juine |
+| M | [Harry](roles/Harry.md) | Visboer te Juine |
+| M | [Piet](roles/Piet.md) | Dorpsgek (als dekmantel) |
+| V | [Bep](roles/Bep.md) | Vrouw van apotheker en dokter Christiaan |
+| V | [Tina](roles/Tina.md) | Oude vrijster |
+| V | [Hührdjatgnoeipschnoelg](roles/Huhrdjatgnoeipschnoelg.md) | Door pastoor Gijsbrecht geadopteerd kindje |
+| M | [Henk de CCXVIIe (=217e)](roles/Henk_de_CCXVIIe.md) | Zoon van caféhouder Henk en Hetty van café 'Het Centrum' |
+| V | [Bella](roles/Bella.md) | Dochter van de kroegbazen van café 'In de Walrus' |
+| V | [Truus](roles/Truus.md) | Bardame van Anita en Anton van café 'In de Walrus' |
+| V | [Marloes](roles/Marloes.md) | Veldwachter |
+| V | [Anita](roles/Anita.md) | Weduwe van wijlen Anton |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)

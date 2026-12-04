@@ -12,7 +12,6 @@ Souls Of Filth is the most experimental Levend Cluedo, intended for an experienc
 
 ## Downloads
 
-- [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
 
 ## Setting
@@ -25,25 +24,26 @@ Kees kwam naakt de kamer in kwam rennen vanuit de keuken en viel daar op de gron
 
 ## Rollen
 
-| Naam | Functie |
-|------|---------|
-| [Aorta](roles/Aorta.md) | jongeman, slagerszoon |
-| [Corpus](roles/Corpus.md) | jongedame, necrofiele, dochter van Bleeke |
-| [Faustus](roles/Faustus.md) | jongeman, dealer |
-| [Kees](roles/Kees.md) | man, gabber, vriend van Anita |
-| [Mortus](roles/Mortus.md) | jongedame die wil geofferd worden |
-| [Manson](roles/Manson.md) | jongeman, satanist |
-| [Crowley](roles/Crowley.md) | jongeman, satanist |
-| [Natasja](roles/Natasja.md) | jongedame, werkzoekende satanistische priesteres |
-| [Joy](roles/Joy.md) | jongedame, chirurge |
-| [Melody](roles/Melody.md) | jongedame, bassiste van de band 'Souls of Filth', hypochonder en DE MOORDENAAR! |
-| [Kurt](roles/Kurt.md) | jongeman, zanger |
-| [Christ](roles/Christ.md) | jongedame, drumster |
-| [Embryon](roles/Embryon.md) | jongedame, slachtster |
-| [Jaws](roles/Jaws.md) | jongeman die vampier wil worden |
-| [Mary](roles/Mary.md) | jongedame die werkt bij de bloedbank |
-| [Bleeke](roles/Bleeke.md) | man, begravenisondernemer, vader van Susan, weduwe (ex-vrouw Compostus) |
+| M/V | Naam | Functie |
+|-----|------|---------|
+| M | [Aorta](roles/Aorta.md) | jongeman, slagerszoon |
+| V | [Corpus](roles/Corpus.md) | jongedame, necrofiele, dochter van Bleeke |
+| M | [Faustus](roles/Faustus.md) | jongeman, dealer |
+| M | [Kees](roles/Kees.md) | man, gabber, vriend van Anita |
+| V | [Mortus](roles/Mortus.md) | jongedame die wil geofferd worden |
+| M | [Manson](roles/Manson.md) | jongeman, satanist |
+| M | [Crowley](roles/Crowley.md) | jongeman, satanist |
+| V | [Natasja](roles/Natasja.md) | jongedame, werkzoekende satanistische priesteres |
+| V | [Joy](roles/Joy.md) | jongedame, chirurge |
+| V | [Melody](roles/Melody.md) | jongedame, bassiste van de band 'Souls of Filth', hypochonder en DE MOORDENAAR! |
+| M | [Kurt](roles/Kurt.md) | jongeman, zanger |
+| V | [Christ](roles/Christ.md) | jongedame, drumster |
+| V | [Embryon](roles/Embryon.md) | jongedame, slachtster |
+| M | [Jaws](roles/Jaws.md) | jongeman die vampier wil worden |
+| V | [Mary](roles/Mary.md) | jongedame die werkt bij de bloedbank |
+| M | [Bleeke](roles/Bleeke.md) | man, begravenisondernemer, vader van Susan, weduwe (ex-vrouw Compostus) |
 
 ??? note "Voor de leiding"
 
     - [Alle rollen, één rol per pagina (.docx)](roles.docx)
+    - [Origineel script (.odt)](script.odt)
