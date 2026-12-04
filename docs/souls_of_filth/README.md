@@ -14,8 +14,6 @@ Souls Of Filth is the most experimental Levend Cluedo, intended for an experienc
 
 - [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -27,21 +25,25 @@ Kees kwam naakt de kamer in kwam rennen vanuit de keuken en viel daar op de gron
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Aorta](roles/Aorta.md) | jongeman, slagerszoon | [.docx](roles/Aorta.docx) |
-| [Corpus](roles/Corpus.md) | jongedame, necrofiele, dochter van Bleeke | [.docx](roles/Corpus.docx) |
-| [Faustus](roles/Faustus.md) | jongeman, dealer | [.docx](roles/Faustus.docx) |
-| [Kees](roles/Kees.md) | man, gabber, vriend van Anita | [.docx](roles/Kees.docx) |
-| [Mortus](roles/Mortus.md) | jongedame die wil geofferd worden | [.docx](roles/Mortus.docx) |
-| [Manson](roles/Manson.md) | jongeman, satanist | [.docx](roles/Manson.docx) |
-| [Crowley](roles/Crowley.md) | jongeman, satanist | [.docx](roles/Crowley.docx) |
-| [Natasja](roles/Natasja.md) | jongedame, werkzoekende satanistische priesteres | [.docx](roles/Natasja.docx) |
-| [Joy](roles/Joy.md) | jongedame, chirurge | [.docx](roles/Joy.docx) |
-| [Melody](roles/Melody.md) | jongedame, bassiste van de band 'Souls of Filth', hypochonder en DE MOORDENAAR! | [.docx](roles/Melody.docx) |
-| [Kurt](roles/Kurt.md) | jongeman, zanger | [.docx](roles/Kurt.docx) |
-| [Christ](roles/Christ.md) | jongedame, drumster | [.docx](roles/Christ.docx) |
-| [Embryon](roles/Embryon.md) | jongedame, slachtster | [.docx](roles/Embryon.docx) |
-| [Jaws](roles/Jaws.md) | jongeman die vampier wil worden | [.docx](roles/Jaws.docx) |
-| [Mary](roles/Mary.md) | jongedame die werkt bij de bloedbank | [.docx](roles/Mary.docx) |
-| [Bleeke](roles/Bleeke.md) | man, begravenisondernemer, vader van Susan, weduwe (ex-vrouw Compostus) | [.docx](roles/Bleeke.docx) |
+| Naam | Functie |
+|------|---------|
+| [Aorta](roles/Aorta.md) | jongeman, slagerszoon |
+| [Corpus](roles/Corpus.md) | jongedame, necrofiele, dochter van Bleeke |
+| [Faustus](roles/Faustus.md) | jongeman, dealer |
+| [Kees](roles/Kees.md) | man, gabber, vriend van Anita |
+| [Mortus](roles/Mortus.md) | jongedame die wil geofferd worden |
+| [Manson](roles/Manson.md) | jongeman, satanist |
+| [Crowley](roles/Crowley.md) | jongeman, satanist |
+| [Natasja](roles/Natasja.md) | jongedame, werkzoekende satanistische priesteres |
+| [Joy](roles/Joy.md) | jongedame, chirurge |
+| [Melody](roles/Melody.md) | jongedame, bassiste van de band 'Souls of Filth', hypochonder en DE MOORDENAAR! |
+| [Kurt](roles/Kurt.md) | jongeman, zanger |
+| [Christ](roles/Christ.md) | jongedame, drumster |
+| [Embryon](roles/Embryon.md) | jongedame, slachtster |
+| [Jaws](roles/Jaws.md) | jongeman die vampier wil worden |
+| [Mary](roles/Mary.md) | jongedame die werkt bij de bloedbank |
+| [Bleeke](roles/Bleeke.md) | man, begravenisondernemer, vader van Susan, weduwe (ex-vrouw Compostus) |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

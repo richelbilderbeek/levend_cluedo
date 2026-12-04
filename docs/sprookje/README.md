@@ -13,30 +13,32 @@ Sprookje is a Levend Cluedo situated in a fairytale forest. The (mostly stupid) 
 ## Downloads
 
 - [Download the script (.odt)](script.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Madelief](roles/Madelief.md) | Een heks die vroeger een koekjeshuisje had | [.docx](roles/Madelief.docx) |
-| [Gorma](roles/Gorma.md) | De gemene en slechte fee | [.docx](roles/Gorma.docx) |
-| [Sien](roles/Sien.md) | De Goede Fee | [.docx](roles/Sien.docx) |
-| [Eieren](roles/Eieren.md) | Een aardige dwerg | [.docx](roles/Eieren.docx) |
-| [Kaas](roles/Kaas.md) | Een gemene, machtswellustige dwerg | [.docx](roles/Kaas.docx) |
-| [Boter](roles/Boter.md) | Een aardige dwerg | [.docx](roles/Boter.docx) |
-| [Sneeuwwitje](roles/Sneeuwwitje.md) | Nymfomaan en luxeverslaafd | [.docx](roles/Sneeuwwitje.docx) |
-| [Roodkapje](roles/Roodkapje.md) | Iemand die macht wil en de Rode Kap van Karate heeft | [.docx](roles/Roodkapje.docx) |
-| [Grover](roles/Grover.md) | Prins | [.docx](roles/Grover.docx) |
-| [Sjaak Bonenstaak](roles/Sjaak_Bonenstaak.md) | Rijke stinkerd | [.docx](roles/Sjaak_Bonenstaak.docx) |
-| [Lobbes](roles/Lobbes.md) | Pygmeereus + Priester | [.docx](roles/Lobbes.docx) |
-| [Papier](roles/Papier.md) | Een beetje een watjesspookje | [.docx](roles/Papier.docx) |
-| [Steen](roles/Steen.md) | Een gemeen en militaristisch spookje | [.docx](roles/Steen.docx) |
-| [Schaar](roles/Schaar.md) | Een aardig en dealend spookje | [.docx](roles/Schaar.docx) |
-| [Gans](roles/Gans.md) | De zus van Rietje | [.docx](roles/Gans.docx) |
-| [Rietje](roles/Rietje.md) | Junk en de zus van Gans | [.docx](roles/Rietje.docx) |
-| [Tom](roles/Tom.md) | Meester in de Grimmse vechtkunst, ex-moordenaar, volgeling | [.docx](roles/Tom.docx) |
-| [Hester](roles/Hester.md) | Heroinehoer | [.docx](roles/Hester.docx) |
-| [Knorretje](roles/Knorretje.md) | Een vrolijk en opgewekt varkentje | [.docx](roles/Knorretje.docx) |
-| [Winnie](roles/Winnie.md) | De welbekende simpele, lieve beer Winnie de Pooh | [.docx](roles/Winnie.docx) |
+| Naam | Functie |
+|------|---------|
+| [Madelief](roles/Madelief.md) | Een heks die vroeger een koekjeshuisje had |
+| [Gorma](roles/Gorma.md) | De gemene en slechte fee |
+| [Sien](roles/Sien.md) | De Goede Fee |
+| [Eieren](roles/Eieren.md) | Een aardige dwerg |
+| [Kaas](roles/Kaas.md) | Een gemene, machtswellustige dwerg |
+| [Boter](roles/Boter.md) | Een aardige dwerg |
+| [Sneeuwwitje](roles/Sneeuwwitje.md) | Nymfomaan en luxeverslaafd |
+| [Roodkapje](roles/Roodkapje.md) | Iemand die macht wil en de Rode Kap van Karate heeft |
+| [Grover](roles/Grover.md) | Prins |
+| [Sjaak Bonenstaak](roles/Sjaak_Bonenstaak.md) | Rijke stinkerd |
+| [Lobbes](roles/Lobbes.md) | Pygmeereus + Priester |
+| [Papier](roles/Papier.md) | Een beetje een watjesspookje |
+| [Steen](roles/Steen.md) | Een gemeen en militaristisch spookje |
+| [Schaar](roles/Schaar.md) | Een aardig en dealend spookje |
+| [Gans](roles/Gans.md) | De zus van Rietje |
+| [Rietje](roles/Rietje.md) | Junk en de zus van Gans |
+| [Tom](roles/Tom.md) | Meester in de Grimmse vechtkunst, ex-moordenaar, volgeling |
+| [Hester](roles/Hester.md) | Heroinehoer |
+| [Knorretje](roles/Knorretje.md) | Een vrolijk en opgewekt varkentje |
+| [Winnie](roles/Winnie.md) | De welbekende simpele, lieve beer Winnie de Pooh |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

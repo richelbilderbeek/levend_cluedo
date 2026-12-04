@@ -14,8 +14,6 @@ Juine Anno 2000 is a Levend Cluedo situated in a small village called Juine. The
 
 - [Download the script and setting description (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -63,26 +61,30 @@ Het nieuw geadopteerde kindje van de pastoor heet Hührdjatgnoeipschnoelg
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Henk de CCXVIe (=216e)](roles/Henk_de_CCXVIe.md) | Caféhouder van het café 'Het Centrum' | [.docx](roles/Henk_de_CCXVIe.docx) |
-| [Hetty de CCXVIe (=216e)](roles/Hetty_de_CCXVIe.md) | Vrouw Henk de CCXVIe | [.docx](roles/Hetty_de_CCXVIe.docx) |
-| [Gijsbrecht](roles/Gijsbrecht.md) | Katholiek pastoor van het dorp Juine | [.docx](roles/Gijsbrecht.docx) |
-| [Hans](roles/Hans.md) | Partner van de visboer | [.docx](roles/Hans.docx) |
-| [Ruud](roles/Ruud.md) | Postbode van het dorp Juine | [.docx](roles/Ruud.docx) |
-| [Tom](roles/Tom.md) | Schillenboer | [.docx](roles/Tom.docx) |
-| [Jacoba](roles/Jacoba.md) | Vrouw van de schillenboer Tom, spiritueel | [.docx](roles/Jacoba.docx) |
-| [Klaas](roles/Klaas.md) | Schoolmeester van de middelbare school 'De Vlindertuin' | [.docx](roles/Klaas.docx) |
-| [Clara](roles/Clara.md) | Vrouw van Arend-Jan, de notaris | [.docx](roles/Clara.docx) |
-| [Arend-Jan](roles/Arend_Jan.md) | De notaris van Juine | [.docx](roles/Arend_Jan.docx) |
-| [Christiaan](roles/Christiaan.md) | Apotheker en dokter van het dorp Juine | [.docx](roles/Christiaan.docx) |
-| [Harry](roles/Harry.md) | Visboer te Juine | [.docx](roles/Harry.docx) |
-| [Piet](roles/Piet.md) | Dorpsgek (als dekmantel) | [.docx](roles/Piet.docx) |
-| [Bep](roles/Bep.md) | Vrouw van apotheker en dokter Christiaan | [.docx](roles/Bep.docx) |
-| [Tina](roles/Tina.md) | Oude vrijster | [.docx](roles/Tina.docx) |
-| [Hührdjatgnoeipschnoelg](roles/Huhrdjatgnoeipschnoelg.md) | Door pastoor Gijsbrecht geadopteerd kindje | [.docx](roles/Huhrdjatgnoeipschnoelg.docx) |
-| [Henk de CCXVIIe (=217e)](roles/Henk_de_CCXVIIe.md) | Zoon van caféhouder Henk en Hetty van café 'Het Centrum' | [.docx](roles/Henk_de_CCXVIIe.docx) |
-| [Bella](roles/Bella.md) | Dochter van de kroegbazen van café 'In de Walrus' | [.docx](roles/Bella.docx) |
-| [Truus](roles/Truus.md) | Bardame van Anita en Anton van café 'In de Walrus' | [.docx](roles/Truus.docx) |
-| [Marloes](roles/Marloes.md) | Veldwachter | [.docx](roles/Marloes.docx) |
-| [Anita](roles/Anita.md) | Weduwe van wijlen Anton | [.docx](roles/Anita.docx) |
+| Naam | Functie |
+|------|---------|
+| [Henk de CCXVIe (=216e)](roles/Henk_de_CCXVIe.md) | Caféhouder van het café 'Het Centrum' |
+| [Hetty de CCXVIe (=216e)](roles/Hetty_de_CCXVIe.md) | Vrouw Henk de CCXVIe |
+| [Gijsbrecht](roles/Gijsbrecht.md) | Katholiek pastoor van het dorp Juine |
+| [Hans](roles/Hans.md) | Partner van de visboer |
+| [Ruud](roles/Ruud.md) | Postbode van het dorp Juine |
+| [Tom](roles/Tom.md) | Schillenboer |
+| [Jacoba](roles/Jacoba.md) | Vrouw van de schillenboer Tom, spiritueel |
+| [Klaas](roles/Klaas.md) | Schoolmeester van de middelbare school 'De Vlindertuin' |
+| [Clara](roles/Clara.md) | Vrouw van Arend-Jan, de notaris |
+| [Arend-Jan](roles/Arend_Jan.md) | De notaris van Juine |
+| [Christiaan](roles/Christiaan.md) | Apotheker en dokter van het dorp Juine |
+| [Harry](roles/Harry.md) | Visboer te Juine |
+| [Piet](roles/Piet.md) | Dorpsgek (als dekmantel) |
+| [Bep](roles/Bep.md) | Vrouw van apotheker en dokter Christiaan |
+| [Tina](roles/Tina.md) | Oude vrijster |
+| [Hührdjatgnoeipschnoelg](roles/Huhrdjatgnoeipschnoelg.md) | Door pastoor Gijsbrecht geadopteerd kindje |
+| [Henk de CCXVIIe (=217e)](roles/Henk_de_CCXVIIe.md) | Zoon van caféhouder Henk en Hetty van café 'Het Centrum' |
+| [Bella](roles/Bella.md) | Dochter van de kroegbazen van café 'In de Walrus' |
+| [Truus](roles/Truus.md) | Bardame van Anita en Anton van café 'In de Walrus' |
+| [Marloes](roles/Marloes.md) | Veldwachter |
+| [Anita](roles/Anita.md) | Weduwe van wijlen Anton |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

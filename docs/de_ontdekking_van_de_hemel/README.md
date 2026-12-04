@@ -21,8 +21,6 @@ This Levend Cluedo is suitable for all ages.
 - [Newspaper](newspaper.md): to be handed out to all
   ([.pdf](newspaper.pdf))
 - Individual scripts: to be distributed to the individual actors
-  - [All roles, one role per page (.docx)](roles.docx)
-  - [All roles, one file per role (.zip)](roles.zip)
   - [Original script (.odt)](script.odt)
   - [Original script (.doc)](script.doc)
 
@@ -56,25 +54,27 @@ De resterende 15/16de van de bevolking zijn:
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Arnout](roles/Arnout.md) | Veldwachter | [.docx](roles/Arnout.docx) |
-| [Boris](roles/Boris.md) | Burgemeester | [.docx](roles/Boris.docx) |
-| [Eduard](roles/Eduard.md) | Geestelijke | [.docx](roles/Eduard.docx) |
-| [Eppel](roles/Eppel.md) | Uitvindster | [.docx](roles/Eppel.docx) |
-| [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje | [.docx](roles/Glycerientje.docx) |
-| [Godelief](roles/Godelief.md) | Barvrouw | [.docx](roles/Godelief.docx) |
-| [Hans](roles/Hans.md) | Postbode/robot | [.docx](roles/Hans.docx) |
-| [Hee](roles/Hee.md) | Slavin | [.docx](roles/Hee.docx) |
-| [Hiëronimus](roles/Hieronimus.md) | Astroloog | [.docx](roles/Hieronimus.docx) |
-| [Isaac](roles/Isaac.md) | Brug/tunnelbouwer | [.docx](roles/Isaac.docx) |
-| [Jezus](roles/Jezus.md) | Timmerman | [.docx](roles/Jezus.docx) |
-| [Moen](roles/Moen.md) | Beeldhoudster | [.docx](roles/Moen.docx) |
-| [Pamela](roles/Pamela.md) | Non | [.docx](roles/Pamela.docx) |
-| [Wibra](roles/Wibra.md) | Non | [.docx](roles/Wibra.docx) |
-| [Wie](roles/Wie.md) | Boer | [.docx](roles/Wie.docx) |
+| Naam | Functie |
+|------|---------|
+| [Arnout](roles/Arnout.md) | Veldwachter |
+| [Boris](roles/Boris.md) | Burgemeester |
+| [Eduard](roles/Eduard.md) | Geestelijke |
+| [Eppel](roles/Eppel.md) | Uitvindster |
+| [Glycerientje](roles/Glycerientje.md) | Kruidenvrouwtje |
+| [Godelief](roles/Godelief.md) | Barvrouw |
+| [Hans](roles/Hans.md) | Postbode/robot |
+| [Hee](roles/Hee.md) | Slavin |
+| [Hiëronimus](roles/Hieronimus.md) | Astroloog |
+| [Isaac](roles/Isaac.md) | Brug/tunnelbouwer |
+| [Jezus](roles/Jezus.md) | Timmerman |
+| [Moen](roles/Moen.md) | Beeldhoudster |
+| [Pamela](roles/Pamela.md) | Non |
+| [Wibra](roles/Wibra.md) | Non |
+| [Wie](roles/Wie.md) | Boer |
 
 ??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)
 
     **16. WEILEN Kenau, smid**
 

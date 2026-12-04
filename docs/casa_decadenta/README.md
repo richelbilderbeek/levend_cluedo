@@ -14,8 +14,6 @@ Casa Decadenta is a Levend Cluedo situated in a hotel of a ski resort. Next to s
 
 - [Download the script and setting description (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -27,34 +25,38 @@ Rollen geschreven door Francesc Montsserrat, Maarten Bleeker en Richèl Bilderbe
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Cathrin](roles/Cathrin.md) | Private eye | [.docx](roles/Cathrin.docx) |
-| [Wiebe](roles/Wiebe.md) | dichter, romanticus | [.docx](roles/Wiebe.docx) |
-| [Wolfgang](roles/Wolfgang.md) | Skileraar | [.docx](roles/Wolfgang.docx) |
-| [Daisy](roles/Daisy.md) | Schoonmaakster van het hotel | [.docx](roles/Daisy.docx) |
-| [Lolita](roles/Lolita.md) | Dochter van de directeur van het hotel | [.docx](roles/Lolita.docx) |
-| [Helen](roles/Helen.md) | Vrouw van de directeur van het hotel | [.docx](roles/Helen.docx) |
-| [Brad](roles/Brad.md) | Directeur van het hotel | [.docx](roles/Brad.docx) |
-| [Mamma](roles/Mamma.md) | beginnende prostituees de kneepjes van het vak leren, voormalig verpleegster | [.docx](roles/Mamma.docx) |
-| [Clair](roles/Clair.md) | Bankdirectrice | [.docx](roles/Clair.docx) |
-| [Pearl](roles/Pearl.md) | Hoer | [.docx](roles/Pearl.docx) |
-| [El Banjo](roles/El_Banjo.md) | Pooier | [.docx](roles/El_Banjo.docx) |
-| [Diamond](roles/Diamond.md) | Hoer voor El Banjo | [.docx](roles/Diamond.docx) |
-| [Jimmy](roles/Jimmy.md) | Cameraman | [.docx](roles/Jimmy.docx) |
-| [Shane](roles/Shane.md) | Producent | [.docx](roles/Shane.docx) |
-| [Jean-Pierre](roles/Jean_Pierre.md) | Regisseur van pornofilms | [.docx](roles/Jean_Pierre.docx) |
-| [Johannes de Doper](roles/Johannes_de_Doper.md) | Dealer | [.docx](roles/Johannes_de_Doper.docx) |
-| [David](roles/David.md) | Mannetje onder Calzone ai Funghi, Jood | [.docx](roles/David.docx) |
-| [Calzone ai Funghi](roles/Calzone_ai_Funghi.md) | Donne (=leider van de Trampolini’s), Italiaan | [.docx](roles/Calzone_ai_Funghi.docx) |
-| [Castro](roles/Castro.md) | Executor (=huurmoordenaar), Ier | [.docx](roles/Castro.docx) |
-| [Friedrich](roles/Friedrich.md) | Burgemeester van de stad Tirol | [.docx](roles/Friedrich.docx) |
-| [Soft](roles/Soft.md) | Hoer | [.docx](roles/Soft.docx) |
-| [Marvin](roles/Marvin.md) | Pooier | [.docx](roles/Marvin.docx) |
-| [Bubblin’](roles/Bubblin.md) | Hoer | [.docx](roles/Bubblin.docx) |
-| [Ida](roles/Ida.md) | Vrouw van de burgemeester, pornoster (Amber) | [.docx](roles/Ida.docx) |
-| [Britney](roles/Britney.md) | Naaktfotomodel | [.docx](roles/Britney.docx) |
-| [Steven](roles/Steven.md) | Impresario | [.docx](roles/Steven.docx) |
-| [Marie](roles/Marie.md) | Vakantievierende Nobelprijswinnares Biologie | [.docx](roles/Marie.docx) |
-| [Jomanda](roles/Jomanda.md) | Nep healer en medium, actrice | [.docx](roles/Jomanda.docx) |
-| [Hedwig](roles/Hedwig.md) | Iemand met het syndroom van Down | [.docx](roles/Hedwig.docx) |
+| Naam | Functie |
+|------|---------|
+| [Cathrin](roles/Cathrin.md) | Private eye |
+| [Wiebe](roles/Wiebe.md) | dichter, romanticus |
+| [Wolfgang](roles/Wolfgang.md) | Skileraar |
+| [Daisy](roles/Daisy.md) | Schoonmaakster van het hotel |
+| [Lolita](roles/Lolita.md) | Dochter van de directeur van het hotel |
+| [Helen](roles/Helen.md) | Vrouw van de directeur van het hotel |
+| [Brad](roles/Brad.md) | Directeur van het hotel |
+| [Mamma](roles/Mamma.md) | beginnende prostituees de kneepjes van het vak leren, voormalig verpleegster |
+| [Clair](roles/Clair.md) | Bankdirectrice |
+| [Pearl](roles/Pearl.md) | Hoer |
+| [El Banjo](roles/El_Banjo.md) | Pooier |
+| [Diamond](roles/Diamond.md) | Hoer voor El Banjo |
+| [Jimmy](roles/Jimmy.md) | Cameraman |
+| [Shane](roles/Shane.md) | Producent |
+| [Jean-Pierre](roles/Jean_Pierre.md) | Regisseur van pornofilms |
+| [Johannes de Doper](roles/Johannes_de_Doper.md) | Dealer |
+| [David](roles/David.md) | Mannetje onder Calzone ai Funghi, Jood |
+| [Calzone ai Funghi](roles/Calzone_ai_Funghi.md) | Donne (=leider van de Trampolini’s), Italiaan |
+| [Castro](roles/Castro.md) | Executor (=huurmoordenaar), Ier |
+| [Friedrich](roles/Friedrich.md) | Burgemeester van de stad Tirol |
+| [Soft](roles/Soft.md) | Hoer |
+| [Marvin](roles/Marvin.md) | Pooier |
+| [Bubblin’](roles/Bubblin.md) | Hoer |
+| [Ida](roles/Ida.md) | Vrouw van de burgemeester, pornoster (Amber) |
+| [Britney](roles/Britney.md) | Naaktfotomodel |
+| [Steven](roles/Steven.md) | Impresario |
+| [Marie](roles/Marie.md) | Vakantievierende Nobelprijswinnares Biologie |
+| [Jomanda](roles/Jomanda.md) | Nep healer en medium, actrice |
+| [Hedwig](roles/Hedwig.md) | Iemand met het syndroom van Down |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

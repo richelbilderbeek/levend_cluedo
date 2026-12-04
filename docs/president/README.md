@@ -14,8 +14,6 @@ President is a Levend Cluedo situated in a bar with a wide range of character ro
 
 - [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -29,25 +27,29 @@ Tijdens het tellen van de stemmen op 10 Juni 2004 leek het eerst dat de langhari
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Bonnie](roles/Bonnie.md) | Dievegge | [.docx](roles/Bonnie.docx) |
-| [Maria](roles/Maria.md) | Minister van onderwijs | [.docx](roles/Maria.docx) |
-| [Loïs](roles/Lois.md) | Reporter | [.docx](roles/Lois.docx) |
-| [James](roles/James.md) | Barman | [.docx](roles/James.docx) |
-| [Jan-Harm (Sjamaan)](roles/Jan_Harm.md) | Dealer en wapenhandelaar | [.docx](roles/Jan_Harm.docx) |
-| [Angie (Angel)](roles/Angie.md) | Vriendinnetje van Sjamaan | [.docx](roles/Angie.docx) |
-| [Victor](roles/Victor.md) | President | [.docx](roles/Victor.docx) |
-| [Leonie](roles/Leonie.md) | Vrouw van de president | [.docx](roles/Leonie.docx) |
-| [Gordon](roles/Gordon.md) | Detective | [.docx](roles/Gordon.docx) |
-| [Mike](roles/Mike.md) | Cameraman | [.docx](roles/Mike.docx) |
-| [Willem](roles/Willem.md) | Zoon van de president | [.docx](roles/Willem.docx) |
-| [Stephanie](roles/Stephanie.md) | Vriendinnetje van Willem | [.docx](roles/Stephanie.docx) |
-| [Viola](roles/Viola.md) | Schobbejak, machtswellusteling | [.docx](roles/Viola.docx) |
-| [Alice](roles/Alice.md) | Vrouw van de minister van Economische Dingen Judas | [.docx](roles/Alice.docx) |
-| [Judas](roles/Judas.md) | Minister van Economische Dingen | [.docx](roles/Judas.docx) |
-| [Christine](roles/Christine.md) | Fotografe en Secretaresse met fototoestel | [.docx](roles/Christine.docx) |
-| [Margareth](roles/Margareth.md) | Minister van Defensie | [.docx](roles/Margareth.docx) |
-| [John](roles/John.md) | Hippie | [.docx](roles/John.docx) |
-| [Jane](roles/Jane.md) | Sensatiebeluste jonge vrouw | [.docx](roles/Jane.docx) |
-| [Cammy](roles/Cammy.md) | Kolonel | [.docx](roles/Cammy.docx) |
+| Naam | Functie |
+|------|---------|
+| [Bonnie](roles/Bonnie.md) | Dievegge |
+| [Maria](roles/Maria.md) | Minister van onderwijs |
+| [Loïs](roles/Lois.md) | Reporter |
+| [James](roles/James.md) | Barman |
+| [Jan-Harm (Sjamaan)](roles/Jan_Harm.md) | Dealer en wapenhandelaar |
+| [Angie (Angel)](roles/Angie.md) | Vriendinnetje van Sjamaan |
+| [Victor](roles/Victor.md) | President |
+| [Leonie](roles/Leonie.md) | Vrouw van de president |
+| [Gordon](roles/Gordon.md) | Detective |
+| [Mike](roles/Mike.md) | Cameraman |
+| [Willem](roles/Willem.md) | Zoon van de president |
+| [Stephanie](roles/Stephanie.md) | Vriendinnetje van Willem |
+| [Viola](roles/Viola.md) | Schobbejak, machtswellusteling |
+| [Alice](roles/Alice.md) | Vrouw van de minister van Economische Dingen Judas |
+| [Judas](roles/Judas.md) | Minister van Economische Dingen |
+| [Christine](roles/Christine.md) | Fotografe en Secretaresse met fototoestel |
+| [Margareth](roles/Margareth.md) | Minister van Defensie |
+| [John](roles/John.md) | Hippie |
+| [Jane](roles/Jane.md) | Sensatiebeluste jonge vrouw |
+| [Cammy](roles/Cammy.md) | Kolonel |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

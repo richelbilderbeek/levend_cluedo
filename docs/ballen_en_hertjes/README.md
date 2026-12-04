@@ -16,8 +16,6 @@ Ballen En Hertjes is a Levend Cluedo about the stereotypic student life about be
 - [Download the script (odt)](script.odt)
 - [Download the setting description (doc)](setting.doc)
 - [Download the setting description (odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -31,21 +29,25 @@ Vandaag is er op vliegveld Eelde een vliegtuig neergestort met alle leden van de
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Thomas](roles/Thomas.md) | Lid van dispuut ‘Hero’ | [.docx](roles/Thomas.docx) |
-| [Truus](roles/Truus.md) | Lid van dispuut ‘Hero’ | [.docx](roles/Truus.docx) |
-| [Janjaap](roles/Janjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ | [.docx](roles/Janjaap.docx) |
-| [Kittie](roles/Kittie.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ | [.docx](roles/Kittie.docx) |
-| [Ronald](roles/Ronald.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ | [.docx](roles/Ronald.docx) |
-| [Jaapjanjaap](roles/Jaapjanjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ | [.docx](roles/Jaapjanjaap.docx) |
-| [Rudi](roles/Rudi.md) | Lid van dispuut ‘Hero’, praat met een ‘erw’ | [.docx](roles/Rudi.docx) |
-| [Katjaapjan](roles/Katjaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ | [.docx](roles/Katjaapjan.docx) |
-| [Marcel](roles/Marcel.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ | [.docx](roles/Marcel.docx) |
-| [Birgit](roles/Birgit.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ | [.docx](roles/Birgit.docx) |
-| [Maria](roles/Maria.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ | [.docx](roles/Maria.docx) |
-| [Jaapjan](roles/Jaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ | [.docx](roles/Jaapjan.docx) |
-| [Bridget](roles/Bridget.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ | [.docx](roles/Bridget.docx) |
-| [Henk](roles/Henk.md) | Lid van dispuut Hero, praat met een ‘erw’ | [.docx](roles/Henk.docx) |
-| [Sonya](roles/Sonya.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ | [.docx](roles/Sonya.docx) |
-| [Tanya](roles/Tanya.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ | [.docx](roles/Tanya.docx) |
+| Naam | Functie |
+|------|---------|
+| [Thomas](roles/Thomas.md) | Lid van dispuut ‘Hero’ |
+| [Truus](roles/Truus.md) | Lid van dispuut ‘Hero’ |
+| [Janjaap](roles/Janjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| [Kittie](roles/Kittie.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| [Ronald](roles/Ronald.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| [Jaapjanjaap](roles/Jaapjanjaap.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| [Rudi](roles/Rudi.md) | Lid van dispuut ‘Hero’, praat met een ‘erw’ |
+| [Katjaapjan](roles/Katjaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| [Marcel](roles/Marcel.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| [Birgit](roles/Birgit.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| [Maria](roles/Maria.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+| [Jaapjan](roles/Jaapjan.md) | Lid van dispuut ‘KKK’, praat met een ‘erw’ |
+| [Bridget](roles/Bridget.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| [Henk](roles/Henk.md) | Lid van dispuut Hero, praat met een ‘erw’ |
+| [Sonya](roles/Sonya.md) | Lid van dispuut ‘Amazones’, praat met een ‘erw’ |
+| [Tanya](roles/Tanya.md) | Lid van dispuut ‘KO’, praat met een ‘erw’ |
+
+??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)

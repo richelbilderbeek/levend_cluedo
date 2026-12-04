@@ -14,8 +14,6 @@ Juine Anno 1900 is a Levend Cluedo script situated in Juine, a very small villag
 
 - [Download the script and setting description (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -87,29 +85,31 @@ weduwe
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Mario](roles/Mario.md) | Eigenaar pizzaria (met bezorgservice) | [.docx](roles/Mario.docx) |
-| [Stef](roles/Stef.md) | Smid | [.docx](roles/Stef.docx) |
-| [Alexander](roles/Alexander.md) | Houthakker | [.docx](roles/Alexander.docx) |
-| [Wally](roles/Wally.md) | Visser | [.docx](roles/Wally.docx) |
-| [Piet](roles/Piet.md) | Eigenaar Chinees restaurant (met bezorgservice) | [.docx](roles/Piet.docx) |
-| [Theo](roles/Theo.md) | Fietsenmaker | [.docx](roles/Theo.docx) |
-| [Mozuf](roles/Mozuf.md) | Arkbouwer, weerman | [.docx](roles/Mozuf.docx) |
-| [Truus](roles/Truus.md) | Barvrouw 'Het Centrum' | [.docx](roles/Truus.docx) |
-| [Dokter Bernard](roles/Dokter_Bernard.md) | Tandarts | [.docx](roles/Dokter_Bernard.docx) |
-| [Rosa](roles/Rosa.md) | Communiste uit Moskou | [.docx](roles/Rosa.docx) |
-| [Hetty de 119<sup>e</sup>](roles/Hetty_de_119e.md) | Kroegbazin 'Het Centrum' | [.docx](roles/Hetty_de_119e.docx) |
-| [Magdaria](roles/Magdaria.md) | Barvrouw 'In De Walrus' | [.docx](roles/Magdaria.docx) |
-| [Mien](roles/Mien.md) | Mijnwerkster | [.docx](roles/Mien.docx) |
-| [Cornée](roles/Cornee.md) | De SRV-fiets-eigenaresse | [.docx](roles/Cornee.docx) |
-| [Madelène](roles/Madelene.md) | Eigenaresse van dierenwinkel 'In Het Poesje' | [.docx](roles/Madelene.docx) |
-| [Debby](roles/Debby.md) | Dominee uit Reykjavik | [.docx](roles/Debby.docx) |
-| [Willy](roles/Willy.md) | Poëet | [.docx](roles/Willy.docx) |
-| [Jannie](roles/Jannie.md) | Bazin 'In De Walrus' | [.docx](roles/Jannie.docx) |
-| [Jaap](roles/Jaap.md) | Baas van 'In De Walrus' | [.docx](roles/Jaap.docx) |
+| Naam | Functie |
+|------|---------|
+| [Mario](roles/Mario.md) | Eigenaar pizzaria (met bezorgservice) |
+| [Stef](roles/Stef.md) | Smid |
+| [Alexander](roles/Alexander.md) | Houthakker |
+| [Wally](roles/Wally.md) | Visser |
+| [Piet](roles/Piet.md) | Eigenaar Chinees restaurant (met bezorgservice) |
+| [Theo](roles/Theo.md) | Fietsenmaker |
+| [Mozuf](roles/Mozuf.md) | Arkbouwer, weerman |
+| [Truus](roles/Truus.md) | Barvrouw 'Het Centrum' |
+| [Dokter Bernard](roles/Dokter_Bernard.md) | Tandarts |
+| [Rosa](roles/Rosa.md) | Communiste uit Moskou |
+| [Hetty de 119<sup>e</sup>](roles/Hetty_de_119e.md) | Kroegbazin 'Het Centrum' |
+| [Magdaria](roles/Magdaria.md) | Barvrouw 'In De Walrus' |
+| [Mien](roles/Mien.md) | Mijnwerkster |
+| [Cornée](roles/Cornee.md) | De SRV-fiets-eigenaresse |
+| [Madelène](roles/Madelene.md) | Eigenaresse van dierenwinkel 'In Het Poesje' |
+| [Debby](roles/Debby.md) | Dominee uit Reykjavik |
+| [Willy](roles/Willy.md) | Poëet |
+| [Jannie](roles/Jannie.md) | Bazin 'In De Walrus' |
+| [Jaap](roles/Jaap.md) | Baas van 'In De Walrus' |
 
 ??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)
 
     **20. Henk**
 

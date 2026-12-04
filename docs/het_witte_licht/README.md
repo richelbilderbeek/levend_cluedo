@@ -14,8 +14,6 @@ Het Witte Licht is an advanced Levend Cluedo situated in a soccer-mad small vill
 
 - [Download the script (.odt)](script.odt)
 - [Download the setting description (.odt)](setting.odt)
-- [Download all roles, one role per page (.docx)](roles.docx)
-- [Download all roles, one file per role (.zip)](roles.zip)
 
 ## Setting
 
@@ -63,22 +61,24 @@ Geschreven door Bart Pander en Richèl Bilderbeek
 
 ## Rollen
 
-| Naam | Functie | Download |
-|------|---------|----------|
-| [Snoelkuh](roles/Snoelkuh.md) | Hooligan van FC Noppuhjagers | [.docx](roles/Snoelkuh.docx) |
-| [Frickckuh](roles/Frickckuh.md) | Hooligan van FC Noppuhjagers | [.docx](roles/Frickckuh.docx) |
-| [Bello](roles/Bello.md) | Supporter KLOMP | [.docx](roles/Bello.docx) |
-| [Ebbe](roles/Ebbe.md) | Supporter KLOMP | [.docx](roles/Ebbe.docx) |
-| [Sjon](roles/Sjon.md) | Keeper van KLOMP | [.docx](roles/Sjon.docx) |
-| [Druijfje](roles/Druijfje.md) | Vrouw van Gullip (die eigenlijk een vrouw is!) | [.docx](roles/Druijfje.docx) |
-| [Spuck](roles/Spuck.md) | Scheidsrechter | [.docx](roles/Spuck.docx) |
-| [Sjaan](roles/Sjaan.md) | Scout van FC KGM | [.docx](roles/Sjaan.docx) |
-| [Oes](roles/Oes.md) | Dokter van de streek Noppuh | [.docx](roles/Oes.docx) |
-| [L4-AQ](roles/L4_AQ.md) | Buitenaards wezen, als dekmantel cheerleader van KLOMP | [.docx](roles/L4_AQ.docx) |
-| [Øckul](roles/Ockul.md) | Kantinebeheerder van het enige voetbalveld van de streek Noppuh | [.docx](roles/Ockul.docx) |
-| [Sjaak](roles/Sjaak.md) | Spits van FC Noppuhjagers | [.docx](roles/Sjaak.docx) |
+| Naam | Functie |
+|------|---------|
+| [Snoelkuh](roles/Snoelkuh.md) | Hooligan van FC Noppuhjagers |
+| [Frickckuh](roles/Frickckuh.md) | Hooligan van FC Noppuhjagers |
+| [Bello](roles/Bello.md) | Supporter KLOMP |
+| [Ebbe](roles/Ebbe.md) | Supporter KLOMP |
+| [Sjon](roles/Sjon.md) | Keeper van KLOMP |
+| [Druijfje](roles/Druijfje.md) | Vrouw van Gullip (die eigenlijk een vrouw is!) |
+| [Spuck](roles/Spuck.md) | Scheidsrechter |
+| [Sjaan](roles/Sjaan.md) | Scout van FC KGM |
+| [Oes](roles/Oes.md) | Dokter van de streek Noppuh |
+| [L4-AQ](roles/L4_AQ.md) | Buitenaards wezen, als dekmantel cheerleader van KLOMP |
+| [Øckul](roles/Ockul.md) | Kantinebeheerder van het enige voetbalveld van de streek Noppuh |
+| [Sjaak](roles/Sjaak.md) | Spits van FC Noppuhjagers |
 
 ??? note "Voor de leiding"
+
+    - [Alle rollen, één rol per pagina (.docx)](roles.docx)
 
     **13. Gullip (overleden)**
 
