@@ -42,7 +42,7 @@ When you do this easy and fun Levend Cluedo, make sure to serve grog!
 | V | [Richele](roles/Richele.md) | Oliebaron van de Shell | [.docx](roles/Richele.docx) |
 | V | [Sam](roles/Sam.md) | Vechtpiraat | [.docx](roles/Sam.docx) |
 
-## Voor de leiding
+??? note "Voor de leiding"
 
-- [Voorbereiding](voorbereiding.md)
-- [Verklaring](verklaring.md) (spoilers!)
+    - [Voorbereiding](voorbereiding.md)
+    - [Verklaring](verklaring.md) (spoilers!)
