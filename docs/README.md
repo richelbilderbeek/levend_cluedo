@@ -1,5 +1,9 @@
 # Levend Cluedo
 
+This is
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
+collection of Levend Cluedo scripts.
+
 Levend Cluedo ('Living Cluedo') is an improvised theatre-play
 in which every actor gets a personal script with his/her character's
 history and from then on improvises.
