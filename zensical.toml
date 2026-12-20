@@ -26,6 +26,7 @@ nav = [
     { "Juine Anno 2000" = "juine_anno_2000/README.md" },
     { "President" = "president/README.md" },
   ]},
+  { "About me" = "about_me.md" },
 ]
 
 [project.theme]
